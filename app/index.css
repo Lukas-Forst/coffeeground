@@ -1,0 +1,11 @@
+.button-container{
+    
+    display: grid;
+    
+}
+.container{
+    display: grid;
+    
+    justify-content: center;
+    align-items: center;
+}
